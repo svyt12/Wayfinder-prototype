@@ -1,0 +1,10 @@
+{
+  "description": "Helps women and night commuters find safer walking routes with trusted safe havens, live urban insights, AR guidance, and privacy-first location sharing.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
