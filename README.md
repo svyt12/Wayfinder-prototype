@@ -15,7 +15,7 @@
 
 ---
 
-## Complete 15-Screen Storyboard Flow
+## Complete Storyboard Flow
 
 1. **Splash & Onboarding (Privacy Pledge):** Introduces UN SDG 5 empowerment, zero location tracking, and onboarding entry.
 2. **Sign In & Verified User Authentication:** Email/password login paired with a cryptographic session verification badge for community reporting.
